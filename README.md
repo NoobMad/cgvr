@@ -4,6 +4,12 @@ Aligned with **United Nations Sustainable Development Goal 7 (Affordable and Cle
 
 Developed in C++ using OpenGL, FreeGLUT, and GLU.
 
+## Download
+
+**Windows x64 build (no installer, no runtime required):**
+[cgvr-windows-x64-v1.0.0.zip](https://github.com/NoobMad/cgvr/releases/download/v1.0.0/cgvr-windows-x64-v1.0.0.zip)
+— extract and run `AgrivoltaicSimulator.exe`. All releases: [Releases page](https://github.com/NoobMad/cgvr/releases).
+
 ---
 
 ## 1. Project Overview
