@@ -1,0 +1,14 @@
+# Compiled object files
+*.o
+*.obj
+
+# IDE / Editor folders
+.vs/
+.vscode/
+*.layout
+*.depend
+
+# Temporary files
+*.tmp
+*.log
+temp_*/
