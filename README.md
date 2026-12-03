@@ -93,8 +93,6 @@ Agricultural land is facing dual demand: feeding a growing global population whi
 
 ```
 cgvr/
-├── AgrivoltaicSimulator.exe   // Compiled standalone executable
-├── freeglut.dll               // 64-bit FreeGLUT runtime DLL
 ├── build.bat                  // One-click Windows build script
 ├── Makefile                   // Standard makefile
 ├── README.md                  // Project documentation
@@ -121,6 +119,9 @@ cgvr/
     └── freeglut/              // Bundled FreeGLUT include, lib, bin
 ```
 
+> **Note:** `AgrivoltaicSimulator.exe` and `freeglut.dll` are build outputs and are not
+> tracked in git (see `.gitignore`). Build them locally with `build.bat` or `make`.
+
 ---
 
 ## 6. Building & Running
@@ -141,7 +142,11 @@ make
 ```
 
 ### Running the Simulator:
-Double-click `AgrivoltaicSimulator.exe` or launch from terminal:
+The executable needs the FreeGLUT runtime DLL beside it. Copy it once after building:
+```cmd
+copy external\freeglut\bin\freeglut.dll .
+```
+Then double-click `AgrivoltaicSimulator.exe` or launch from terminal:
 ```cmd
 .\AgrivoltaicSimulator.exe
 ```
